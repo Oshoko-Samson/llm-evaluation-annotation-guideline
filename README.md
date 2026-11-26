@@ -1,6 +1,6 @@
 > **Sample document.** This is an original practice guideline written by Oshoko Samson to show how I structure LLM evaluation and annotation work. It is not based on any client's confidential material.
 
-**Author:** Oshoko Samson Akorede | **Version:** 1.0 | **Last updated:** November 2025
+**Author:** Oshoko Samson Akorede | **Version:** 1.0 | **Last updated:** November 2026
 
 # LLM Evaluation & Multimodal Data Annotation Guideline
 
